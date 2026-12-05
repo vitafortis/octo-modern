@@ -23,7 +23,7 @@ export interface Fingerprint {
 	kind?: 'octoprint' | 'moonraker';
 }
 
-/** pg·modern-style network explanation: how octo·modern reaches a container. */
+/** Lanthorn-style network explanation: how octo·modern reaches a container. */
 export interface SelfNetworks {
 	inContainer: boolean;
 	/** Our own container name, when found in this Docker host's container list. */

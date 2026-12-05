@@ -360,7 +360,7 @@
 					<p class="mt-1 text-xs text-muted-foreground">
 						In Arcane, open <b class="font-medium text-foreground">Settings → API Keys</b> and create a key with read-only permissions:
 						<span class="font-mono">environments:list</span>, <span class="font-mono">containers:list</span>, <span class="font-mono">containers:read</span>
-						(<span class="font-mono">projects:list</span> and <span class="font-mono">projects:read</span> are harmless; pg·modern’s key works too). Stored encrypted.
+						(<span class="font-mono">projects:list</span> and <span class="font-mono">projects:read</span> are harmless; Lanthorn’s key works too). Stored encrypted.
 					</p>
 					{#if config?.managers.length}
 						<div class="mt-3 divide-y divide-border rounded-lg border border-border">

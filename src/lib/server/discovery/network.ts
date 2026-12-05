@@ -1,7 +1,7 @@
 /**
  * Where octo·modern sits relative to an OctoPrint container: on a shared Docker
  * network, through a published port, or with no route (and which network fixes that).
- * Adapted from pg·modern.
+ * Adapted from Lanthorn.
  */
 import { hostname, networkInterfaces } from 'node:os';
 import { IN_CONTAINER } from '../config.ts';
